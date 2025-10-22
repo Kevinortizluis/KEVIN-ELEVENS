@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEVIN ELEVEN HONESTY STORE</title>
+    <link rel="icon" type="image/jpeg" href="kevin1.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">KEVIN ELEVEN HONESTY STORE</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#why-us">Why Us</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Kevin Eleven Honesty Store: Snacks, Drinks, and Essentials!</h2>
+            <p>Everything you need - affordable, quick, and within your reach!</p>
+            <a href="#products" class="button">View Products</a>
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="container">
+            <h3>Our Products</h3>
+            <div class="product-list">
+                <div class="product-item">
+                    <img src="product1.jpg" alt="Softdrinks" class="zoom-img">
+                    <h4>Beverages</h4>
+                    <p><strong>Coke/Royal/Sprite (MISMO):</strong><br>
+                        Case (12pcs): ₱196 | Single: ₱22<br><br>
+                        <strong>Wilkins Water:</strong><br>
+                        Case (24pcs): ₱225 | Single: ₱15
+                    </p>
+                </div>
+                <div class="product-item">
+                    <img src="product2.jpg" alt="Juice Drinks" class="zoom-img">
+                    <h4>Juice Drinks</h4>
+                    <p>Minute Maid, Nutriboost Choco & Strawberry</p>
+                </div>
+                <div class="product-item">
+                    <img src="product3.jpg" alt="Snacks" class="zoom-img">
+                    <h4>Snacks</h4>
+                    <p>Chips, Biscuits, Snacks</p>
+                </div>
+                <div class="product-item">
+                    <img src="product4.jpg" alt="Basic Goods" class="zoom-img">
+                    <h4>Essentials</h4>
+                    <p>Noodles, Century Tuna, Coffee</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us">
+        <div class="container">
+            <h3>Why Choose Us?</h3>
+            <p>We aim to provide the best experience for our customers through quality products, affordability, and convenience.</p>
+            <div class="why-us-grid">
+                <div class="why-card">
+                    <img src="kevin13.jpg" alt="Quality Products">
+                    <h4>Quality Products</h4>
+                    <p>We offer only fresh and trusted snacks, drinks, and essentials to ensure customer satisfaction.</p>
+                </div>
+                <div class="why-card">
+                    <img src="kevin12.jpg" alt="Affordable Prices">
+                    <h4>Affordable Prices</h4>
+                    <p>Our products are reasonably priced, giving you the best value for your money every time.</p>
+                </div>
+                <div class="why-card">
+                    <img src="kevin11.jpg" alt="Convenient Service">
+                    <h4>Convenient Service</h4>
+                    <p>Located near workplaces and schools, we provide fast and easy access to your daily essentials.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="video">
+        <div class="container video-section">
+            <h3>Featured Product - Predator Energy Drink</h3>
+            <video controls>
+                <source src="Predator.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <p class="video-caption">Discover our best-selling energy drink!</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h3>About Us</h3>
+            <p>Kevin Eleven Honesty Store is your go-to spot for affordable snacks, drinks, and daily essentials. 
+            Conveniently located near workplaces and schools, we provide quick and reliable service from Monday to Saturday. 
+            Our goal is to make sure every customer leaves satisfied, with quality products at prices that won’t break the budget.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h3>Contact Us</h3>
+            <p><strong>Phone:</strong> 0951 927 6459</p>
+            <p><strong>Email:</strong> kevinortizluis.15@gmail.com</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Kevin Eleven Honesty Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Image Zoom -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="imgPreview">
+    </div>
+
+    <script>
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("imgPreview");
+        const closeBtn = document.querySelector(".close");
+
+        document.querySelectorAll(".zoom-img").forEach(img => {
+            img.onclick = () => {
+                modal.style.display = "flex";
+                modalImg.src = img.src;
+            };
+        });
+
+        closeBtn.onclick = () => { modal.style.display = "none"; };
+        modal.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; };
+    </script>
+
+</body>
+</html>
